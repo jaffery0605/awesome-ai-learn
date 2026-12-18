@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-openai
+python-dotenv
+pydantic>=2,<3
+jupyterlab
+ipykernel
