@@ -1,0 +1,108 @@
+
+{
+  "claims": {
+    "team": "Claims Operations",
+    "guidelines": [
+      {
+        "code": "CLM-101",
+        "issue": "Missing mandatory claim information",
+        "resolution": "Verify all mandatory claim fields and request missing information before resubmission."
+      },
+      {
+        "code": "CLM-102",
+        "issue": "Invalid transaction identifier",
+        "resolution": "Verify the transaction identifier against the original purchase record."
+      },
+      {
+        "code": "CLM-103",
+        "issue": "Duplicate claim",
+        "resolution": "Check the existing claim status before allowing another submission."
+      },
+      {
+        "code": "CLM-STATUS",
+        "issue": "Claim status enquiry",
+        "resolution": "Explain the supported statuses: submitted, under review, approved, rejected, payment pending and completed."
+      }
+    ]
+  },
+  "payments": {
+    "team": "Payment Operations",
+    "guidelines": [
+      {
+        "code": "PAY-201",
+        "issue": "Invalid payment information",
+        "resolution": "Verify the registered payment information before requesting another payment attempt."
+      },
+      {
+        "code": "PAY-202",
+        "issue": "Payment gateway timeout",
+        "resolution": "Wait 15 minutes and verify the previous transaction status before considering a retry."
+      },
+      {
+        "code": "PAY-203",
+        "issue": "Rejected payment",
+        "resolution": "Escalate the rejected payment to the finance operations team."
+      },
+      {
+        "code": "PAY-204",
+        "issue": "Duplicate payment",
+        "resolution": "Do not initiate additional payments. Escalate to finance operations for reconciliation."
+      },
+      {
+        "code": "PAY-205",
+        "issue": "Payment gateway outage",
+        "resolution": "Check the payment service health and escalate to payment operations."
+      }
+    ]
+  },
+  "authentication": {
+    "team": "Identity and Access Management",
+    "guidelines": [
+      {
+        "code": "AUTH-401",
+        "issue": "Authentication failure",
+        "resolution": "Verify credentials and multi-factor authentication configuration."
+      },
+      {
+        "code": "AUTH-403",
+        "issue": "Insufficient permissions",
+        "resolution": "Request the required permissions through the approved IT access portal."
+      },
+      {
+        "code": "AUTH-423",
+        "issue": "Account locked",
+        "resolution": "Use the approved self-service password reset or account recovery process."
+      }
+    ]
+  },
+  "application": {
+    "team": "Application Support",
+    "guidelines": [
+      {
+        "code": "APP-500",
+        "issue": "Internal server error",
+        "resolution": "Collect the correlation identifier and investigate application logs."
+      },
+      {
+        "code": "APP-503",
+        "issue": "Service unavailable",
+        "resolution": "Check the service health dashboard and escalate the outage to application support."
+      },
+      {
+        "code": "APP-504",
+        "issue": "Upstream service timeout",
+        "resolution": "Check upstream service availability and dependency health."
+      }
+    ]
+  },
+  "unknown": {
+    "team": "Manual Triage",
+    "guidelines": [
+      {
+        "code": "UNKNOWN",
+        "issue": "Insufficient information or unsupported incident",
+        "resolution": "Request additional incident details and escalate for manual investigation."
+      }
+    ]
+  }
+}

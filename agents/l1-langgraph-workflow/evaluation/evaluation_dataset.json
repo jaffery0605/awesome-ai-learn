@@ -1,0 +1,688 @@
+[
+  {
+    "incident": {
+      "incident_id": "EVAL001",
+      "description": "Claim submission fails with CLM-101 because purchase date is absent.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "claims",
+      "error_code": "CLM-101",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "claims_handler",
+      "assigned_team": "Claims Operations",
+      "supporting_guideline_codes": [
+        "CLM-101"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL002",
+      "description": "Original purchase transaction is rejected as invalid, CLM-102.",
+      "affected_users": 2,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "claims",
+      "error_code": "CLM-102",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "claims_handler",
+      "assigned_team": "Claims Operations",
+      "supporting_guideline_codes": [
+        "CLM-102"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL003",
+      "description": "Customer accidentally submitted the same claim twice.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": true,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "claims",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "claims_handler",
+      "assigned_team": "Claims Operations",
+      "supporting_guideline_codes": [
+        "CLM-103"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL004",
+      "description": "What does payment pending mean in the claim status lifecycle?",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": true,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "claims",
+      "error_code": null,
+      "general_enquiry": true,
+      "priority": "P4",
+      "executed_handler": "claims_handler",
+      "assigned_team": "Claims Operations",
+      "supporting_guideline_codes": [
+        "CLM-STATUS"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL005",
+      "description": "Claim submissions fail with missing mandatory fields for 120 users.",
+      "affected_users": 120,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "claims",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "claims_handler",
+      "assigned_team": "Claims Operations",
+      "supporting_guideline_codes": [
+        "CLM-101"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL006",
+      "description": "Customer requests a change to the maximum eligible claim amount.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "claims",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "claims_handler",
+      "assigned_team": "Claims Operations",
+      "supporting_guideline_codes": [],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL007",
+      "description": "PAY-201: registered bank information is invalid.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "payments",
+      "error_code": "PAY-201",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "payments_handler",
+      "assigned_team": "Payment Operations",
+      "supporting_guideline_codes": [
+        "PAY-201"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL008",
+      "description": "Settlement request timed out with PAY-202; previous transfer may still complete.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": true
+    },
+    "expected": {
+      "category": "payments",
+      "error_code": "PAY-202",
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "payments_handler",
+      "assigned_team": "Payment Operations",
+      "supporting_guideline_codes": [
+        "PAY-202"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL009",
+      "description": "Approved claim payment was rejected by the payment provider.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "payments",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "payments_handler",
+      "assigned_team": "Payment Operations",
+      "supporting_guideline_codes": [
+        "PAY-203"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL010",
+      "description": "Two credits arrived for one approved claim.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": true
+    },
+    "expected": {
+      "category": "payments",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "payments_handler",
+      "assigned_team": "Payment Operations",
+      "supporting_guideline_codes": [
+        "PAY-204"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL011",
+      "description": "Payment gateway offline for 900 customers.",
+      "affected_users": 900,
+      "service_available": false,
+      "workaround_available": false,
+      "financial_risk": true
+    },
+    "expected": {
+      "category": "payments",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P1",
+      "executed_handler": "payments_handler",
+      "assigned_team": "Payment Operations",
+      "supporting_guideline_codes": [
+        "PAY-205"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL012",
+      "description": "PAY-201 appears when attempting payment; impact count is not known.",
+      "affected_users": null,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "payments",
+      "error_code": "PAY-201",
+      "general_enquiry": false,
+      "priority": "UNDETERMINED",
+      "executed_handler": "payments_handler",
+      "assigned_team": "Payment Operations",
+      "supporting_guideline_codes": [
+        "PAY-201"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL013",
+      "description": "AUTH-401 appears during sign-in to the claims portal.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "authentication",
+      "error_code": "AUTH-401",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "authentication_handler",
+      "assigned_team": "Identity and Access Management",
+      "supporting_guideline_codes": [
+        "AUTH-401"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL014",
+      "description": "AUTH-403 on payment dashboard after successful login.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "authentication",
+      "error_code": "AUTH-403",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "authentication_handler",
+      "assigned_team": "Identity and Access Management",
+      "supporting_guideline_codes": [
+        "AUTH-403"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL015",
+      "description": "Account locked after repeated failed sign-in attempts.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": true,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "authentication",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "authentication_handler",
+      "assigned_team": "Identity and Access Management",
+      "supporting_guideline_codes": [
+        "AUTH-423"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL016",
+      "description": "150 engineers cannot authenticate due to credential validation failures.",
+      "affected_users": 150,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "authentication",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "authentication_handler",
+      "assigned_team": "Identity and Access Management",
+      "supporting_guideline_codes": [
+        "AUTH-401"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL017",
+      "description": "Access denied to claims reports; financial impact has not been assessed.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": null
+    },
+    "expected": {
+      "category": "authentication",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "UNDETERMINED",
+      "executed_handler": "authentication_handler",
+      "assigned_team": "Identity and Access Management",
+      "supporting_guideline_codes": [
+        "AUTH-403"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL018",
+      "description": "Employee asks how to transfer ownership of an identity tenant.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": true,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "authentication",
+      "error_code": null,
+      "general_enquiry": true,
+      "priority": "P4",
+      "executed_handler": "authentication_handler",
+      "assigned_team": "Identity and Access Management",
+      "supporting_guideline_codes": [],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL019",
+      "description": "APP-500 on the support portal when opening a ticket.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "application",
+      "error_code": "APP-500",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "application_handler",
+      "assigned_team": "Application Support",
+      "supporting_guideline_codes": [
+        "APP-500"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL020",
+      "description": "APP-504 when the portal calls an upstream dependency.",
+      "affected_users": 5,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "application",
+      "error_code": "APP-504",
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "application_handler",
+      "assigned_team": "Application Support",
+      "supporting_guideline_codes": [
+        "APP-504"
+      ],
+      "requires_escalation": false,
+      "status": "RESOLUTION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL021",
+      "description": "APP-503 service unavailable for 500 engineers.",
+      "affected_users": 500,
+      "service_available": false,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "application",
+      "error_code": "APP-503",
+      "general_enquiry": false,
+      "priority": "P1",
+      "executed_handler": "application_handler",
+      "assigned_team": "Application Support",
+      "supporting_guideline_codes": [
+        "APP-503"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL022",
+      "description": "APP-503 service unavailable for 20 engineers.",
+      "affected_users": 20,
+      "service_available": false,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "application",
+      "error_code": "APP-503",
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "application_handler",
+      "assigned_team": "Application Support",
+      "supporting_guideline_codes": [
+        "APP-503"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL023",
+      "description": "Support portal shows an internal server error for 100 users.",
+      "affected_users": 100,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "application",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "application_handler",
+      "assigned_team": "Application Support",
+      "supporting_guideline_codes": [
+        "APP-500"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL024",
+      "description": "Upstream dependency timeout; workaround availability is unknown.",
+      "affected_users": 2,
+      "service_available": true,
+      "workaround_available": null,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "application",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "UNDETERMINED",
+      "executed_handler": "application_handler",
+      "assigned_team": "Application Support",
+      "supporting_guideline_codes": [
+        "APP-504"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL025",
+      "description": "Please help, it happened again.",
+      "affected_users": null,
+      "service_available": null,
+      "workaround_available": null,
+      "financial_risk": null
+    },
+    "expected": {
+      "category": "unknown",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "UNDETERMINED",
+      "executed_handler": "unknown_handler",
+      "assigned_team": "Manual Triage",
+      "supporting_guideline_codes": [
+        "UNKNOWN"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL026",
+      "description": "Office printer has run out of toner.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": true,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "unknown",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "unknown_handler",
+      "assigned_team": "Manual Triage",
+      "supporting_guideline_codes": [
+        "UNKNOWN"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL027",
+      "description": "Unidentified system is unavailable for 700 users; no service name supplied.",
+      "affected_users": 700,
+      "service_available": false,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "unknown",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P1",
+      "executed_handler": "unknown_handler",
+      "assigned_team": "Manual Triage",
+      "supporting_guideline_codes": [
+        "UNKNOWN"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL028",
+      "description": "Unspecified problem may cause financial loss.",
+      "affected_users": null,
+      "service_available": null,
+      "workaround_available": null,
+      "financial_risk": true
+    },
+    "expected": {
+      "category": "unknown",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P2",
+      "executed_handler": "unknown_handler",
+      "assigned_team": "Manual Triage",
+      "supporting_guideline_codes": [
+        "UNKNOWN"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL029",
+      "description": "How do I reserve a meeting room?",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": true,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "unknown",
+      "error_code": null,
+      "general_enquiry": true,
+      "priority": "P4",
+      "executed_handler": "unknown_handler",
+      "assigned_team": "Manual Triage",
+      "supporting_guideline_codes": [
+        "UNKNOWN"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  },
+  {
+    "incident": {
+      "incident_id": "EVAL030",
+      "description": "Claim, payment and login mentioned in a copied list; no actual symptom described.",
+      "affected_users": 1,
+      "service_available": true,
+      "workaround_available": false,
+      "financial_risk": false
+    },
+    "expected": {
+      "category": "unknown",
+      "error_code": null,
+      "general_enquiry": false,
+      "priority": "P3",
+      "executed_handler": "unknown_handler",
+      "assigned_team": "Manual Triage",
+      "supporting_guideline_codes": [
+        "UNKNOWN"
+      ],
+      "requires_escalation": true,
+      "status": "ESCALATION_RECOMMENDED"
+    }
+  }
+]

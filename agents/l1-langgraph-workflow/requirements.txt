@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-openai
+pydantic>=2,<3
+python-dotenv
+scikit-learn
+numpy
+jupyterlab
+ipykernel
+nbformat

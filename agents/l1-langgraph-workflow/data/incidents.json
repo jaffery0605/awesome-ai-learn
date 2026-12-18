@@ -1,0 +1,83 @@
+
+[
+  {
+    "incident_id": "INC001",
+    "description": "Customer is unable to submit a claim because the transaction identifier is missing. Error CLM-101.",
+    "affected_users": 1,
+    "service_available": true,
+    "workaround_available": false,
+    "financial_risk": false
+  },
+  {
+    "incident_id": "INC002",
+    "description": "Payment gateway is unavailable across all regions. Customers cannot receive approved claim payments.",
+    "affected_users": 2500,
+    "service_available": false,
+    "workaround_available": false,
+    "financial_risk": true
+  },
+  {
+    "incident_id": "INC003",
+    "description": "Employee account is locked after multiple unsuccessful login attempts.",
+    "affected_users": 1,
+    "service_available": true,
+    "workaround_available": true,
+    "financial_risk": false
+  },
+  {
+    "incident_id": "INC004",
+    "description": "The claims application is returning HTTP 504 errors for multiple support engineers.",
+    "affected_users": 150,
+    "service_available": true,
+    "workaround_available": false,
+    "financial_risk": false
+  },
+  {
+    "incident_id": "INC005",
+    "description": "Customer wants to understand the different claim processing statuses.",
+    "affected_users": 1,
+    "service_available": true,
+    "workaround_available": true,
+    "financial_risk": false
+  },
+  {
+    "incident_id": "INC006",
+    "description": "Customer reports that the same claim payment was credited twice.",
+    "affected_users": 1,
+    "service_available": true,
+    "workaround_available": false,
+    "financial_risk": true
+  },
+  {
+    "incident_id": "INC007",
+    "description": "Something is not working. Please fix it.",
+    "affected_users": null,
+    "service_available": null,
+    "workaround_available": null,
+    "financial_risk": null
+  },
+  {
+    "incident_id": "INC008",
+    "description": "Support engineer can log in but receives AUTH-403 when accessing the payment dashboard.",
+    "affected_users": 1,
+    "service_available": true,
+    "workaround_available": false,
+    "financial_risk": false
+  },
+  {
+    "incident_id": "INC009",
+    "description": "The entire claims application is returning HTTP 503. No support engineer can access the application.",
+    "affected_users": 800,
+    "service_available": false,
+    "workaround_available": false,
+    "financial_risk": false
+  },
+  {
+    "incident_id": "INC010",
+    "description": "Customer reports an approved claim payment timed out with error PAY-202.",
+    "affected_users": 1,
+    "service_available": true,
+    "workaround_available": false,
+    "financial_risk": true
+  }
+]

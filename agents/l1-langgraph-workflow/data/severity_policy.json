@@ -1,0 +1,78 @@
+
+{
+  "policy_version": "1.0",
+  "severity_rules": [
+    {
+      "priority": "P1",
+      "description": "Critical service outage",
+      "conditions": {
+        "service_available": false,
+        "minimum_affected_users": 500
+      },
+      "sla_minutes": 15
+    },
+    {
+      "priority": "P2",
+      "description": "Major service disruption or financial risk",
+      "any_conditions": {
+        "minimum_affected_users": 100,
+        "service_available": false,
+        "financial_risk": true
+      },
+      "sla_minutes": 30
+    },
+    {
+      "priority": "P3",
+      "description": "Limited operational impact",
+      "conditions": {
+        "minimum_affected_users": 1
+      },
+      "sla_minutes": 240
+    },
+    {
+      "priority": "P4",
+      "description": "General enquiry without operational impact",
+      "conditions": {
+        "general_enquiry": true
+      },
+      "sla_business_days": 1
+    }
+  ],
+  "severity_evaluation_order": [
+    "P1",
+    "P2",
+    "P4",
+    "P3"
+  ],
+  "insufficient_information": {
+    "priority": "UNDETERMINED",
+    "requires_escalation": true
+  },
+  "mandatory_escalation": {
+    "priorities": [
+      "P1",
+      "P2",
+      "UNDETERMINED"
+    ],
+    "categories": [
+      "unknown"
+    ],
+    "financial_risk": true,
+    "missing_required_information": true,
+    "unsupported_resolution": true,
+    "mandatory_guideline_codes": [
+      "PAY-203",
+      "PAY-204",
+      "PAY-205",
+      "APP-503"
+    ]
+  },
+  "resolution_policy": {
+    "eligible_priorities": [
+      "P3",
+      "P4"
+    ],
+    "requires_supported_resolution": true,
+    "allow_automatic_ticket_closure": false
+  }
+}
