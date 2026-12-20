@@ -1,0 +1,37 @@
+[
+  {
+    "ticket_id": "INC001",
+    "category": "access",
+    "priority": "P2",
+    "status": "open",
+    "resolution_minutes": null
+  },
+  {
+    "ticket_id": "INC002",
+    "category": "payment",
+    "priority": "P1",
+    "status": "closed",
+    "resolution_minutes": 45
+  },
+  {
+    "ticket_id": "INC003",
+    "category": "application",
+    "priority": "P3",
+    "status": "closed",
+    "resolution_minutes": 120
+  },
+  {
+    "ticket_id": "INC004",
+    "category": "access",
+    "priority": "P2",
+    "status": "closed",
+    "resolution_minutes": 30
+  },
+  {
+    "ticket_id": "INC005",
+    "category": "payment",
+    "priority": "P1",
+    "status": "open",
+    "resolution_minutes": null
+  }
+]
