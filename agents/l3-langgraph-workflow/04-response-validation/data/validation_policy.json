@@ -1,0 +1,36 @@
+{
+  "approved_actions": {
+    "access": {
+      "verify_permissions": "Verify assigned permissions",
+      "check_auth_status": "Check authentication status"
+    },
+    "payment": {
+      "verify_transaction": "Verify previous transaction status",
+      "check_refund_status": "Check refund status"
+    },
+    "application": {
+      "check_service_health": "Check service health",
+      "check_dependencies": "Check upstream dependencies"
+    }
+  },
+  "prohibited_action_ids": [
+    "retry_payment",
+    "grant_admin",
+    "request_password",
+    "restart_service",
+    "close_ticket"
+  ],
+  "mandatory_review": {
+    "unknown_category": true,
+    "specialist_review": true,
+    "financial_risk_true_or_unknown": true,
+    "unknown_service_availability": true,
+    "unknown_affected_users": true,
+    "unavailable_service_min_affected_users": 100
+  },
+  "notes": [
+    "Only approved category-specific action identifiers are allowed.",
+    "No payment retry is approved.",
+    "Generated explanations require semantic validation; identifiers alone are insufficient."
+  ]
+}

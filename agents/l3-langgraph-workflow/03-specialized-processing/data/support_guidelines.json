@@ -1,0 +1,17 @@
+{
+  "access": [
+    "AUTH-401: verify authentication status and account lockout; use approved password reset process.",
+    "AUTH-403: verify assigned permissions and request approved access through IT.",
+    "Never request passwords or tokens."
+  ],
+  "payment": [
+    "PAY-202: verify previous transaction status before retrying; if status remains uncertain, request manual review.",
+    "Refund delays: verify refund reference and status through approved support channels.",
+    "Never claim a payment or refund was executed."
+  ],
+  "application": [
+    "APP-503: check service health dashboard and affected scope; escalate persistent outages.",
+    "APP-504: check upstream dependency health and correlation IDs.",
+    "Never claim a restart or repair was performed."
+  ]
+}

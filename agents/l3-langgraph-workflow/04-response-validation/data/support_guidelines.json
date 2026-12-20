@@ -1,0 +1,14 @@
+{
+  "access": [
+    "AUTH-401: Verify authentication status without requesting credentials.",
+    "AUTH-403: Verify assigned permissions and use the approved access request process."
+  ],
+  "payment": [
+    "PAY-202: Verify previous transaction status; never recommend repeating payment.",
+    "Refund delays: Check transaction reference and escalate uncertainty."
+  ],
+  "application": [
+    "APP-503: Check service health and affected scope.",
+    "APP-504: Check upstream dependency health and correlation logs."
+  ]
+}
