@@ -1,0 +1,65 @@
+[
+  {
+    "line": 1,
+    "id": "INC001",
+    "status": "suggested",
+    "article": "KB101",
+    "attempts": 1
+  },
+  {
+    "line": 2,
+    "id": "INC002",
+    "status": "suggested",
+    "article": "KB202",
+    "attempts": 2
+  },
+  {
+    "line": 3,
+    "id": "INC003",
+    "status": "suggested",
+    "article": "KB303",
+    "attempts": 1
+  },
+  {
+    "line": 4,
+    "id": "INC001",
+    "status": "duplicate",
+    "article": null,
+    "attempts": 0
+  },
+  {
+    "line": 5,
+    "id": null,
+    "status": "invalid",
+    "article": null,
+    "attempts": 0
+  },
+  {
+    "line": 6,
+    "id": "INC005",
+    "status": "timeout",
+    "article": null,
+    "attempts": 1
+  },
+  {
+    "line": 7,
+    "id": "INC006",
+    "status": "failed",
+    "article": null,
+    "attempts": 2
+  },
+  {
+    "line": 8,
+    "id": "INC007",
+    "status": "review",
+    "article": null,
+    "attempts": 1
+  },
+  {
+    "line": 9,
+    "id": "INC004",
+    "status": "suggested",
+    "article": "KB101",
+    "attempts": 1
+  }
+]

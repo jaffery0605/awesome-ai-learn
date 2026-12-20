@@ -1,0 +1,9 @@
+{"id":" inc001 ","priority":"p2","description":" VPN unavailable "}
+{"id":"INC002","priority":"P1","description":"Claim payment delayed"}
+{"id":"INC003","priority":"P3","description":"App crashes"}
+{"id":"INC001","priority":"P1","description":"Repeated incident"}
+{"id":"INC004","priority":"P9","description":"Wrong priority"}
+{"id":"INC005","priority":"P2","description":"Device check"}
+{"id":"INC006","priority":"P3","description":"Password reset"}
+{"id":"INC007","priority":"P4","description":"Unknown issue"}
+{"id":"INC004","priority":"P2","description":"VPN disconnected"}
