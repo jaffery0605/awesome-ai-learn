@@ -1,0 +1,20 @@
+[
+  {
+    "ticket_id": "INC001",
+    "description": "Cannot sign in",
+    "priority": "P2",
+    "category": "access"
+  },
+  {
+    "ticket_id": "INC002",
+    "description": "Payment timeout",
+    "priority": "P1",
+    "category": "payment"
+  },
+  {
+    "ticket_id": "INC003",
+    "description": "Application slow",
+    "priority": "P3",
+    "category": "application"
+  }
+]

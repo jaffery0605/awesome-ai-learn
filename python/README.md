@@ -5,7 +5,7 @@ Develop strong Python programming and software engineering skills through practi
 | Assessment | Topic | Availability |
 |---|---|---|
 | [P1](python/p1-python-fundamentals/) | Python Fundamentals and Data Manipulation | Available |
-| P2 | Functions and Exception Handling | Upcoming |
+| [P2](python/p2-functions-and-exceptions/) | Functions, Comprehensions and Exception Handling | Available |
 | P3 | Object-Oriented Programming | Upcoming |
 | P4 | SOLID Principles and Design Patterns | Upcoming |
 | P5 | Decorators, Generators and Context Managers | Upcoming |
