@@ -1,0 +1,5 @@
+{"request_id": "REQ001", "prompt": "Check VPN access.", "failures_before_success": 0}
+{"request_id": "REQ002", "prompt": "Investigate payment timeout.", "failures_before_success": 1}
+{"request_id": "REQ003", "prompt": "Explain the password reset policy.", "failures_before_success": 2}
+{"request_id": "REQ004", "prompt": "Review device compliance.", "failures_before_success": 0}
+{"request_id": "REQ005", "prompt": "Find the claim escalation process.", "failures_before_success": 1}
