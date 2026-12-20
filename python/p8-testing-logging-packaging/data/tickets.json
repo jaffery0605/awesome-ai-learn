@@ -1,0 +1,18 @@
+[
+  {
+    "ticket_id": "INC001",
+    "description": "Cannot sign in to VPN."
+  },
+  {
+    "ticket_id": "INC002",
+    "description": "Claim payment is pending."
+  },
+  {
+    "ticket_id": "INC003",
+    "description": "Application crashes on launch."
+  },
+  {
+    "ticket_id": "INC004",
+    "description": "How do I submit a service request?"
+  }
+]
