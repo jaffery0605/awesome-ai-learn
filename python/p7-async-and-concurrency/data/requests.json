@@ -1,0 +1,62 @@
+{
+  "normal_jobs": [
+    {
+      "request_id": "REQ001",
+      "prompt": "Check VPN access.",
+      "delay": 0.24
+    },
+    {
+      "request_id": "REQ002",
+      "prompt": "Investigate claim payment.",
+      "delay": 0.12
+    },
+    {
+      "request_id": "REQ003",
+      "prompt": "Explain password reset.",
+      "delay": 0.2
+    },
+    {
+      "request_id": "REQ004",
+      "prompt": "Check device compliance.",
+      "delay": 0.16
+    },
+    {
+      "request_id": "REQ005",
+      "prompt": "Find escalation guidance.",
+      "delay": 0.2
+    },
+    {
+      "request_id": "REQ006",
+      "prompt": "Review login failure.",
+      "delay": 0.12
+    }
+  ],
+  "failure_jobs": [
+    {
+      "request_id": "MIX001",
+      "prompt": "Check service health.",
+      "delay": 0.04
+    },
+    {
+      "request_id": "MIX002",
+      "prompt": "Fetch delayed incident status.",
+      "delay": 0.8
+    },
+    {
+      "request_id": "MIX003",
+      "prompt": "Check claims service.",
+      "delay": 0.03,
+      "fail": true
+    },
+    {
+      "request_id": "MIX004",
+      "prompt": "Review device status.",
+      "delay": 0.06
+    }
+  ],
+  "cancel_job": {
+    "request_id": "CAN001",
+    "prompt": "Run a long diagnosis.",
+    "delay": 3.0
+  }
+}
