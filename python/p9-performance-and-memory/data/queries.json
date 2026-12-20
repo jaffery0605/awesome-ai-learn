@@ -1,0 +1,35 @@
+{
+  "lookup_ids": [
+    "KB000002",
+    "KB000006",
+    "KB999999",
+    "KB000001",
+    "KB000002"
+  ],
+  "cache_requests": [
+    [
+      "v1",
+      "vpn access"
+    ],
+    [
+      "v1",
+      "payment status"
+    ],
+    [
+      "v1",
+      "vpn access"
+    ],
+    [
+      "v2",
+      "vpn access"
+    ],
+    [
+      "v1",
+      "payment status"
+    ],
+    [
+      "v1",
+      "vpn access"
+    ]
+  ]
+}
