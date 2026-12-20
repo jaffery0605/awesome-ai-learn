@@ -1,0 +1,22 @@
+[
+  {
+    "request_id": "REQ001",
+    "priority": "P1",
+    "prompt": "Employees cannot connect to VPN."
+  },
+  {
+    "request_id": "REQ002",
+    "priority": "P3",
+    "prompt": "Explain the password reset process."
+  },
+  {
+    "request_id": "REQ003",
+    "priority": "P2",
+    "prompt": "A claim payment is blocked."
+  },
+  {
+    "request_id": "REQ004",
+    "priority": "P4",
+    "prompt": "Where can I find the device setup guide?"
+  }
+]
