@@ -1,0 +1,70 @@
+{
+  "io_jobs": [
+    {
+      "job_id": "IO001",
+      "prompt": "Check VPN access.",
+      "delay": 0.24
+    },
+    {
+      "job_id": "IO002",
+      "prompt": "Investigate claim payment.",
+      "delay": 0.12
+    },
+    {
+      "job_id": "IO003",
+      "prompt": "Reset employee password.",
+      "delay": 0.2
+    },
+    {
+      "job_id": "IO004",
+      "prompt": "Check device compliance.",
+      "delay": 0.16
+    },
+    {
+      "job_id": "IO005",
+      "prompt": "Find escalation policy.",
+      "delay": 0.2
+    },
+    {
+      "job_id": "IO006",
+      "prompt": "Review login failure.",
+      "delay": 0.12
+    }
+  ],
+  "failure_jobs": [
+    {
+      "job_id": "ERR001",
+      "prompt": "Verify service health.",
+      "delay": 0.12
+    },
+    {
+      "job_id": "ERR002",
+      "prompt": "Fetch incident status.",
+      "delay": 0.05,
+      "fail": true
+    },
+    {
+      "job_id": "ERR003",
+      "prompt": "Check account access.",
+      "delay": 0.08
+    }
+  ],
+  "cpu_jobs": [
+    {
+      "job_id": "CPU001",
+      "limit": 160000
+    },
+    {
+      "job_id": "CPU002",
+      "limit": 180000
+    },
+    {
+      "job_id": "CPU003",
+      "limit": 190000
+    },
+    {
+      "job_id": "CPU004",
+      "limit": 210000
+    }
+  ]
+}
